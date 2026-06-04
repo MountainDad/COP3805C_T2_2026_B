@@ -1,0 +1,129 @@
+2026-06-02 15:29:20 From Ollie Shears to Everyone:
+	yes
+	
+2026-06-02 15:29:22 From Terry Sledge to Everyone:
+	Yes
+	
+2026-06-02 15:30:06 From Terry Sledge to Everyone:
+	No
+	
+2026-06-02 15:30:59 From Lowell Burton to Everyone:
+	good afternoon
+	
+2026-06-02 15:31:28 From Lowell Burton to Everyone:
+	yes - I have an nvidia 2080 TI in my home computer
+	
+2026-06-02 15:32:58 From Lowell Burton to Everyone:
+	That's the entire unit , which contains its own ram, cooling, and i/o controls - what is the actual size of thte chip in the GPU?
+	
+2026-06-02 15:33:36 From Lowell Burton to Everyone:
+	GPUs run a LOT of calculations and need extra cooling
+	
+2026-06-02 15:33:37 From Terry Sledge to Everyone:
+	It’s for cooling
+	
+2026-06-02 15:33:37 From Lavar Robinson to Everyone:
+	keep it from over heating
+	
+2026-06-02 15:33:40 From Ricardo Gonzalez to Everyone:
+	To keep it from overheating
+	
+2026-06-02 15:34:06 From Jude Chi to Everyone:
+	Hi, I'm transcribing this call with my Tactiq AI Extension. https://tactiq.io/r/transcribing
+	
+2026-06-02 15:34:59 From Codey Smith to Everyone:
+	Good afternoon, sorry had a meeting go over
+	
+2026-06-02 15:35:30 From Lowell Burton to Everyone:
+	I had discrete graphics cards back in 2000. the Voodoo 3 was great.
+	
+2026-06-02 15:37:50 From Lowell Burton to Everyone:
+	LLM
+	
+2026-06-02 15:38:17 From Lowell Burton to Everyone:
+	Nvdia
+	
+2026-06-02 15:38:21 From Lowell Burton to Everyone:
+	also AMD
+	
+2026-06-02 15:39:09 From Lowell Burton to Everyone:
+	AMD has an 850 Billion dollar market cap. I think they're doing pretty well, even if it isn't Nvidia numbers ;)
+	
+2026-06-02 15:40:51 From Jeremy Caldwell to Everyone:
+	No
+	
+2026-06-02 15:46:37 From Lowell Burton to Everyone:
+	yes
+	
+2026-06-02 15:46:41 From Jeremy Caldwell to Everyone:
+	Yes
+	
+2026-06-02 15:46:43 From Mary Wood to Everyone:
+	yup
+	
+2026-06-02 15:47:15 From Lowell Burton to Everyone:
+	yes
+	
+2026-06-02 15:47:17 From Mary Wood to Everyone:
+	just bought my new RAM
+	
+2026-06-02 15:47:23 From Ricardo Gonzalez to Everyone:
+	Yes
+	
+2026-06-02 15:47:24 From Mary Wood to Everyone:
+	yup
+	
+2026-06-02 15:47:25 From Lavar Robinson to Everyone:
+	no but I want too
+	
+2026-06-02 15:47:27 From Lowell Burton to Everyone:
+	I've been building gaming computers for 25 yeasr
+	
+2026-06-02 15:47:32 From Ricardo Gonzalez to Everyone:
+	Several
+	
+2026-06-02 15:47:37 From Mary Wood to Everyone:
+	it started off for gaming
+	
+2026-06-02 15:52:53 From Ollie Shears to Everyone:
+	yes
+	
+2026-06-02 15:53:00 From Terry Sledge to Everyone:
+	Yes sir
+	
+2026-06-02 15:55:02 From Terry Sledge to Everyone:
+	Yes sir great class
+	
+2026-06-02 15:55:35 From Joseph Lozano to Everyone:
+	Yes sir and thank you very much for your teaching 
+	
+2026-06-02 15:55:48 From Ollie Shears to Everyone:
+	Thank you Dr. Kumar for everything. Have a great rest of your week.
+	
+2026-06-02 15:55:49 From Lavar Robinson to Everyone:
+	Thank you
+	
+2026-06-02 15:55:50 From Jude Chi to Everyone:
+	Thank you
+	
+2026-06-02 15:55:51 From Mary Wood to Everyone:
+	Thank you! \
+	
+2026-06-02 15:55:56 From Codey Smith to Everyone:
+	Thank you
+	
+2026-06-02 15:55:57 From Terry Sledge to Everyone:
+	Thank you 🙏🏾
+	
+2026-06-02 15:56:04 From Adam Mullen to Everyone:
+	Thank you
+	
+2026-06-02 15:56:00 From Ricardo Gonzalez to Everyone:
+	Thank you
+	
+2026-06-02 15:56:18 From Jeremy Caldwell to Everyone:
+	Thank you. And thank you for clarifying the assignment is just the table
+	
+2026-06-02 15:56:23 From Ricardo Gonzalez to Everyone:
+	Goodnight
+	
